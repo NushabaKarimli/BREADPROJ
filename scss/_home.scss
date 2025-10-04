@@ -1,0 +1,412 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+header{
+    position:fixed;
+    z-index: 999;
+    width:100%;
+    .boxes{
+        width:90%;
+        margin:auto auto;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        .logo{
+            a{
+                text-decoration:none;
+                color:white;
+               
+            }
+        }
+        ul{
+            margin:0;
+            padding:0;
+            display:flex;
+            list-style:none;
+            li{  
+                &:nth-child(2){
+                    
+                    ul{ 
+                        margin:0;
+                        padding:0;
+                        list-style: none;
+                        position:absolute;
+                        bottom:0;
+                        left:0;
+                        width:70%;
+                        height:auto;
+                        align-items:flex-start;
+
+                        display:flex;
+                        flex-direction: column;
+                        background-color: grey;
+                    }
+                }
+                
+                a{
+                    text-decoration:none;
+                    display:inline-block;
+                    padding:25px 20px;
+                    color:white;
+                    transition: 0.6s;
+                    position:relative;
+                    i{
+                        position:relative;
+                        span{
+                        position:absolute;
+                        top:30px;
+                        left:50px;
+                    }
+                    }
+                    
+                    
+                     &:hover{
+                    color:grey;
+                }
+                    
+                }
+                }
+                
+                i{
+                    display:inline-block;
+                    padding:25px 15px;
+                    color:white;
+                }
+            }
+        }
+    }
+
+
+#sectionOne{
+    height: 100vh;
+    background-image: url(https://inspirothemes.com/polo/homepages/bakery/slider/slide2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    .boxes{
+        position:absolute;
+        width:60%;
+        top:50%;
+        left:50%;
+        transform:translate(-50%,-50%);
+        .box1{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+        }
+        .box2{
+            
+            padding-top:50px;
+            display:flex;
+            text-align:center;
+            align-items:center;
+            justify-content:center;
+            p{
+                color:white;
+                font-size: 30px;
+            }
+        }
+        .box3{
+            padding:40px 0;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            a{
+                text-decoration:none;
+                color:white;
+                padding:10px 15px;
+                border:2px solid white;
+                border-radius:8px;
+                transition: all 0.3s ease;
+                display:inline-block;
+                &:hover{
+                    background-color: white;
+                    color: black;
+                }
+            }
+        }
+    }
+}
+#sectionTwo{
+    width:100%;
+    height: 90vh;
+    background-image: url(https://inspirothemes.com/polo/homepages/bakery/images/parallax/1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: black;
+    position:relative;
+    position:relative;
+
+    .boxes{
+        
+        width:60%;
+        position:absolute;
+        top:50%;
+        left:50%;
+        transform: translate(-50%,-50%);
+        text-align: center;
+        .box1{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            margin-bottom: 30px;
+            h1{
+                font-size: 100px;
+            }
+            img{
+                margin: 0 6px;
+            }
+            
+        }
+        .box2{
+            p{
+                font-size: 20px;
+                color: grey;
+                margin-bottom: 20px;
+            }
+            a{
+                padding:10px 20px;
+                text-decoration: none;
+                background-color: #2250FC;
+                color: white;
+                display:inline-block;
+                border-radius: 6px;
+                &:hover{
+                    background-color:blue;
+                }
+            }
+        }
+    }
+
+}
+
+#sectionThree{
+    height:80vh;
+    width:100%;
+    padding:90px 0px;
+    .boxes{
+        width:80%;
+        margin:0 auto;
+        display:flex;
+        flex-direction: row;
+        .box1{
+            width:50%;
+            img{
+                width:100%;
+                height:auto;
+            }
+
+        }
+        .box2{
+            text-align:center;
+            margin-left:60px;
+            width:50%;
+            a{
+                text-decoration: none;
+                border: 2px solid black;
+                border-radius: 7px;
+                padding:10px 15px;
+                display:inline-block;
+                margin-top: 50px;
+                color: grey;
+                transition:0.3s;
+                &:hover{
+                    background-color: black;
+                    color:white;
+                }
+            }
+        }
+    }
+}
+
+#sectionFour{
+    padding:70px 0;
+    width:100%;
+    height:100vh;
+    .boxes{
+        width:90%;
+        display:flex;
+        margin:0 auto;
+        .box{
+            text-align:center;
+            width:20%;
+            margin: 0 20px;
+        }
+
+    }
+}
+
+#sectionFive{
+    
+    width:100%;
+    height:100vh;
+    position:relative;
+    background-image: url(https://inspirothemes.com/polo/homepages/bakery/images/parallax/2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+    .overlay{
+        
+        position:absolute;
+        position:relative;
+        top:0;
+        left:0;
+        width:100%;
+        height:100%;
+        background-color: rgba(0, 0, 0, 0.59);
+        .textBox{
+            padding: 90px 0;
+            width:80%;
+            position:absolute;
+            top:50%;
+            left:50%;
+            transform: translate(-50%,-50%);
+            display:flex;
+            flex-direction: column;
+            .boxTop{
+                display:flex;
+                justify-content: center;
+                align-items: center;
+                margin-bottom: 40px;
+                h1{
+                    color:white;
+                }
+                
+            }
+            .boxDown{
+                display:flex;
+                flex-wrap: wrap;
+                width:100%;
+                .box{
+                    width:45%;
+                    display:flex;
+                    flex-direction: row;
+                    margin:20px 30px;
+                    .boxLeft{
+                        width:20%;
+                        img{
+                            width:100%;
+                            border-radius: 50%;
+                        }
+                    }
+                    .boxRight{
+                        
+                        text-align:center;
+                        padding-left: 15px;
+                        
+                        color:white;
+                    }
+                }
+            }
+
+        }
+
+    }
+}
+
+#sectionSix{
+    padding:60px 0;
+
+    
+    .boxTop{
+        width:80%;
+        padding-right:80px;
+        margin: 0 auto;
+        display:flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .boxes{
+        width:80%;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: row;
+        .boxLeft{
+            padding-right: 20px;
+            width:45%;
+            .top{
+                img{
+                    width:100%;
+                    vertical-align: middle;
+                }
+            }
+            .down{
+                padding:10px 0 20px 10px;
+                a{
+                    text-decoration: none;
+                    color: black;
+                }
+            }
+        }
+        .boxRight{
+            padding-left:20px;
+            width:45%;
+            .top{
+                img{
+                    width:100%;
+                    vertical-align: middle;
+                }
+            }
+            .down{
+                padding:10px 0 20px 10px;
+                a{
+                    text-decoration: none;
+                    color: black;
+                }
+            }
+        }
+    }
+}
+
+footer{
+    .boxes{
+        width:80%;
+        margin:0 auto;
+        display:flex;
+        .box1{
+            h1{
+                margin-bottom: 20px;
+            }
+            .btn1{
+                background-color:#0333E8;
+                text-decoration: none;
+                display: inline-block;
+                margin-top: 40px;
+                padding:10px 15px;
+                color: white;
+                border-radius: 8px;
+                &:hover{
+                    background-color:rgba(0, 0, 255, 0.34);
+                }
+            }
+        }
+        .box{
+            display:flex;
+            flex-direction: column;
+            margin: 0 20px;
+            p{
+                width:50%;
+            }
+            a{
+                color:black;
+                text-decoration: none;
+                padding:20px 15px;
+                display: inline-block;
+                
+            }
+            
+        }
+    }
+}
+
+#picture{
+    .boxes{
+        width:50%;
+    }
+
+}
