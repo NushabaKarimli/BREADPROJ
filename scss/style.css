@@ -25,10 +25,12 @@ header .boxes ul {
   padding: 0;
   display: flex;
   list-style: none;
+  align-items: center;
+}
+header .boxes ul li:nth-child(2) {
+  position: relative;
 }
 header .boxes ul li:nth-child(2) ul {
-  margin: 0;
-  padding: 0;
   list-style: none;
   position: absolute;
   bottom: 0;
@@ -38,7 +40,7 @@ header .boxes ul li:nth-child(2) ul {
   align-items: flex-start;
   display: flex;
   flex-direction: column;
-  background-color: grey;
+  background-color: red;
 }
 header .boxes ul li a {
   text-decoration: none;
@@ -47,11 +49,9 @@ header .boxes ul li a {
   color: white;
   transition: 0.6s;
   position: relative;
-}
-header .boxes ul li a i {
   position: relative;
 }
-header .boxes ul li a i span {
+header .boxes ul li a span {
   position: absolute;
   top: 30px;
   left: 50px;
